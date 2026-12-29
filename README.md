@@ -25,7 +25,7 @@ An interactive Power BI dashboard created to explore and analyse the Iris flower
 - Petal and sepal relationships
 - Minimum and maximum measurement analysis
 
-## Author
+## Project By
 **KARTHIKA K K**
 
 Computer Science and Engineering Student
